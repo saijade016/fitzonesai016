@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Membership Plans</title>
+    <link rel="stylesheet" href="web1.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FitZone Gym</h1>
+        <button id="themeBtn">Dark Mode</button>
+    </header>
+
+    <h2>Choose Your Membership Plan</h2>
+
+    <div class="plans">
+
+        <div class="card">
+            <h3>Basic Plan</h3>
+            <h2>₹999 / Month</h2>
+            <p>Access to gym equipment</p>
+            <p>Locker facility</p>
+            <p>Basic workout guidance</p>
+            <button onclick="selectPlan('Basic')">
+                Select Plan
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Standard Plan</h3>
+            <h2>₹1999 / Month</h2>
+            <p>All Basic Plan benefits</p>
+            <p>Personal trainer support</p>
+            <p>Group fitness classes</p>
+            <button onclick="selectPlan('Standard')">
+                Select Plan
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Premium Plan</h3>
+            <h2>₹2999 / Month</h2>
+            <p>All Standard Plan benefits</p>
+            <p>Personal training sessions</p>
+            <p>Diet and nutrition guidance</p>
+            <button onclick="selectPlan('Premium')">
+                Select Plan
+            </button>
+        </div>
+
+    </div>
+
+    <p id="result"></p>
+
+    <script src="web1.js"></script>
+
+</body>
+</html>
